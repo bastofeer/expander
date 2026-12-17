@@ -93,7 +93,7 @@ Footer.TextSize = 12
 Footer.TextXAlignment = Enum.TextXAlignment.Left
 Footer.Parent = MainFrame
 
-_G.HeadSize = 35 
+_G.HeadSize = 10 
 _G.Disabled = false
 _G.ESPEnabled = false
 _G.TracersEnabled = false
